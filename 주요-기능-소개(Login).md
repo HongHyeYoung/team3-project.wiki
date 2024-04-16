@@ -149,5 +149,5 @@
 ### :camera:view
 <details>
 <summary>Image</summary>
-![image](https://github.com/HongHyeYoung/team3-project/assets/103356641/3f102547-6209-4064-a45b-c8ccd9d1a164)
+![image](https://github.com/HongHyeYoung/team3-project/assets/103356641/cc7762e7-ff9f-4d0d-98d0-5b5cca8ab616)
 </details>
