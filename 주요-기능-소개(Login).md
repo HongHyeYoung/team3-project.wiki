@@ -141,7 +141,7 @@
 		}
 		
 		return "redirect:/login";
-	}	
+	    }	
     }
 
 </details>
@@ -149,5 +149,5 @@
 ### :camera:view
 <details>
 <summary>Image</summary>
-![image](https://github.com/HongHyeYoung/team3-project/assets/103356641/80a2db61-0b35-4d5c-859e-981a545b4ec0)
+![image](https://github.com/HongHyeYoung/team3-project/assets/103356641/3f102547-6209-4064-a45b-c8ccd9d1a164)
 </details>
