@@ -150,7 +150,7 @@
 
 ### :computer:code
 <details>
-<summary>MemberService.java/summary>
+<summary>MemberService.java</summary>
 
     package popup.service;
 
@@ -187,7 +187,7 @@
 
 		return member;
 	 }
-    <\details>
+    </details>
     
 ### :camera:view
 <details>
