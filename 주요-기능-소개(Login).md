@@ -146,6 +146,47 @@
 
 </details>
 
+### :computer:code
+<details>
+<summary>MemberService.java/summary>
+
+    package popup.service;
+
+    import java.sql.Date;
+    import java.sql.SQLException;
+    import java.util.HashMap;
+    import java.util.List;
+
+    import org.springframework.beans.factory.annotation.Autowired;
+    import org.springframework.stereotype.Service;
+
+import popup.dto.Member;
+import popup.mapper.MemberMapper;
+
+    @Service
+    public class MemberService {
+
+	@Autowired
+	MemberMapper memberMapper;
+	
+	public List<Member> getMember() throws SQLException, Exception{
+		
+		return memberMapper.getMember();
+	}
+
+	// 로그인
+	public Member getMemberByIdAndPw(String memberId, String memberPw) throws Exception {
+
+		Member member = memberMapper.getMemberByIdAndPw(memberId, memberPw);
+
+		if (member == null) {
+			throw new Exception("존재하지 않는 회원 입니다.");
+		}
+
+		return member;
+	 }
+    <\details>
+
 ### :camera:view
 <details>
 <summary>Image</summary>
