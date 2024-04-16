@@ -146,9 +146,6 @@
 
 </details>
 
-    
-
-### :computer:code
 <details>
 <summary>MemberService.java</summary>
 
