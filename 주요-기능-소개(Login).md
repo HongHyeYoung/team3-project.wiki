@@ -144,7 +144,7 @@ public class LoginController {
 	}	
 }
 ```
-
+</details>
 
 ### :camera:view
 <details>
