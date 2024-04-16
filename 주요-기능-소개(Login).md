@@ -1,13 +1,14 @@
 # :pushpin:Login
 
 ### :heavy_check_mark:로그인
-- 
--
-- 로그인 성공 시 메인 페이지로 이동
+- 로그인 시 DB에 저장된 ID와 PW를 가져와 사용자가 입력한 값과 비교해서 값이 일치할 때 로그인 허용
+- 로그인 성공 시 Session 생성 및 메인 페이지로 이동
 
 
 ### :computer:code
-
+<details>
+<summary>접기</summary>
+</details>
 
 
 ### :camera:view
