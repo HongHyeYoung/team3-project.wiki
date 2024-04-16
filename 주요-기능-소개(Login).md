@@ -10,9 +10,9 @@
 <summary>LoginController.java</summary>
 ```java 
 
-package popup.controller;
+ package popup.controller;
 
-import java.sql.SQLException;
+ import java.sql.SQLException;
 import java.util.ArrayList;
 import java.util.Calendar;
 import java.util.Date;
@@ -33,8 +33,8 @@ import popup.service.AlarmService;
 import popup.service.MemberService;
 import popup.vo.AlarmVo;
 
-@Controller
-public class LoginController {
+  @Controller
+  public class LoginController {
 	
 	@Autowired
 	MemberService memberService;
