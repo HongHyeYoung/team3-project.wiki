@@ -141,8 +141,7 @@ public class LoginController {
 		
 		return "redirect:/login";
 	}	
-}
-```
+} ```
 </details>
 
 
