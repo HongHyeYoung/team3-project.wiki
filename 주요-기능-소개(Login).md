@@ -184,6 +184,7 @@
 
 		return member;
 	 }
+
     </details>
     
 <details>
@@ -232,7 +233,8 @@
 		WHERE member_id = #{memberId} AND member_pw = #{memberPw}
 
 	</select>
-</details>
+
+    </details>
 
 ### :camera:view
 <details>
