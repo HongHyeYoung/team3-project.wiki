@@ -8,7 +8,7 @@
 ### :computer:code
 <details>
 <summary>LoginController.java</summary>
-    ```java 
+    ```
 
     package popup.controller;
 
