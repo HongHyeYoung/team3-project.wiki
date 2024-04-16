@@ -8,7 +8,7 @@
 ### :computer:code
 <details>
 <summary>LoginController.java</summary>
-```java
+``` java
 
 package popup.controller;
 
@@ -143,6 +143,7 @@ public class LoginController {
 		return "redirect:/login";
 	}	
 }
+```
 </details>
 
 
