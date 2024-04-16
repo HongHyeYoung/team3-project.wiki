@@ -185,7 +185,7 @@
 		return member;
 	 }
 
-    </details>
+</details>
     
 <details>
 <summary>MemberMapper.xml</summary>
@@ -234,7 +234,7 @@
 
 	</select>
 
-    </details>
+</details>
 
 ### :camera:view
 <details>
