@@ -151,6 +151,7 @@
 ### :computer:code
 <details>
 <summary>MemberService.java/summary>
+    ```
 
     package popup.service;
 
@@ -162,8 +163,8 @@
     import org.springframework.beans.factory.annotation.Autowired;
     import org.springframework.stereotype.Service;
 
-import popup.dto.Member;
-import popup.mapper.MemberMapper;
+    import popup.dto.Member;
+    import popup.mapper.MemberMapper;
 
     @Service
     public class MemberService {
@@ -188,7 +189,7 @@ import popup.mapper.MemberMapper;
 		return member;
 	 }
     <\details>
-
+    ```
 ### :camera:view
 <details>
 <summary>Image</summary>
