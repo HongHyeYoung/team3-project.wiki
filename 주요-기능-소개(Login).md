@@ -7,7 +7,7 @@
 
 ### :computer:code
 <details>
-<summary>LoginController.java</summary>
+<summary>LoginController.java</summary> </details>
 ```java 
 
 package popup.controller;
@@ -144,7 +144,6 @@ public class LoginController {
 	}	
 }
 ```
-</details>
 
 
 ### :camera:view
