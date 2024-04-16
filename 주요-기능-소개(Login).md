@@ -148,4 +148,7 @@ public class LoginController {
 
 
 ### :camera:view
+<details>
+<summary>Image</summary>
 ![image](https://github.com/HongHyeYoung/team3-project/assets/103356641/80a2db61-0b35-4d5c-859e-981a545b4ec0)
+</details>
