@@ -186,6 +186,53 @@
 	 }
     </details>
     
+<details>
+<summary>MemberMapper.xml</summary>
+
+
+    <?xml version="1.0" encoding="UTF-8"?>
+    <!DOCTYPE mapper
+    PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+    "https://mybatis.org/dtd/mybatis-3-mapper.dtd">
+    <mapper namespace="popup.mapper.MemberMapper">
+
+
+	<resultMap id="memberResultMap" type="popup.dto.Member">
+		<result property="memberNum" column="member_num" />
+		<result property="memberId" column="member_id" />
+		<result property="memberPw" column="member_pw" />
+		<result property="memberNickname" column="member_nickname" />
+		<result property="memberEmail" column="member_email" />
+		<result property="memberType" column="member_type" />
+		<result property="memberCompanyName"
+			column="member_company_name" />
+		<result property="memberCompanyNum" column="member_company_num" />
+		<result property="memberPhoneNum" column="member_phone_num" />
+		<result property="memberCreate" column="member_create" />
+		<result property="memberUpdate" column="member_update" />
+
+	</resultMap>
+
+
+
+
+	<select id="getMemberByIdAndPw" resultMap="memberResultMap">
+		SELECT
+		member_num,
+		member_id,
+		member_pw,
+		member_nickname,
+		member_type,
+		member_company_name,
+		member_company_num,
+		member_phone_num,
+		member_create,
+		member_update
+		From Member
+		WHERE member_id = #{memberId} AND member_pw = #{memberPw}
+
+	</select>
+
 ### :camera:view
 <details>
 <summary>Image</summary>
