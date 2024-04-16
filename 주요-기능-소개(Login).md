@@ -232,6 +232,7 @@
 		WHERE member_id = #{memberId} AND member_pw = #{memberPw}
 
 	</select>
+</details>
 
 ### :camera:view
 <details>
