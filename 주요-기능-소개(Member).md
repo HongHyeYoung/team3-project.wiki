@@ -322,8 +322,10 @@
 </details>
 
 ### :camera: view
+<details>
+<summary>Image</summary>
 <img src="https://github.com/HongHyeYoung/team3-project/assets/103356641/e0dd99a2-729e-4eeb-afea-b87e5825b8b9">
 
-
+</details>
 
 
