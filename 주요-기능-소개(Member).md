@@ -97,7 +97,7 @@
 		
 			
 			boolean member = memberService.insertBusinessMember(memberId,memberPw,memberEmail, 
-    memberCompanyName,memberCompanyNum,memberPhoneNum,memberType);
+                        memberCompanyName,memberCompanyNum,memberPhoneNum,memberType);
 			
 			if(member == true) {
 			 view = "/login";
