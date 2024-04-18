@@ -115,6 +115,8 @@
 
 <details>
 <summary>Image</summary>
+<img src="https://github.com/HongHyeYoung/team3-project/assets/103356641/752b0db9-6e66-4fd4-9a2f-f1a4ddaa6271">
+
 <img src="https://github.com/HongHyeYoung/team3-project/assets/103356641/95df95f7-37c3-4f03-9b6e-0b1b51534f77">
 </details>
 
