@@ -57,11 +57,11 @@
 		int memberType = 1;
 		
 	
-			boolean member = memberService.insertGeneralMember(memberId,memberPw,memberNickname,memberEmail,memberPhoneNum,memberType);
+	        boolean member = memberService.insertGeneralMember(memberId,memberPw,memberNickname,memberEmail,memberPhoneNum,memberType);
 			
-			if(member == true) {
+		if(member == true) {
 				 view = "/login";
-				}	
+			}	
 		
 		
 
@@ -105,9 +105,9 @@
 		
 	
 		return view;
-	}
+          }
 	
-   }
+     }
 
 </details>
 
