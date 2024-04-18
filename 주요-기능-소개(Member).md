@@ -147,6 +147,12 @@
 
 ### :camera: view
 
+<details>
+<summary>Image</summary>
+<img src="https://github.com/HongHyeYoung/team3-project/assets/103356641/95df95f7-37c3-4f03-9b6e-0b1b51534f77">
+</details>
+
+
 ---
 
 ### :heavy_check_mark: MyPage(회원 정보 수정)
