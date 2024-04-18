@@ -129,7 +129,7 @@
 ### :computer: code 
 
 <details>
-<summary>RegisterController.java</summary>
+<summary>MyPageController.java</summary>
     
 
     package popup.controller;
